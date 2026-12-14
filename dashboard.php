@@ -39,4 +39,3 @@ require __DIR__ . '/header.php';
 </a>
 
 <?php require __DIR__ . '/footer.php'; ?>
-
